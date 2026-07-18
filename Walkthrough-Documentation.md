@@ -5,7 +5,7 @@ Diese Checkliste listet alle inhaltlichen und strukturellen Mängel auf, die **v
 ## 🔍 Offene inhaltliche Aufgaben
 
 ### 1. Trassierte Menüeinträge reparieren (Dringend)
-* [ ] **Musik-Seite reparieren (ID 74):** Diese Seite ist im Hauptmenü (Hauptmenü) aktiv verlinkt, ihr Slug in der Datenbank lautet jedoch `__trashed` (obwohl sie veröffentlicht ist).
+* [x] **Musik-Seite reparieren (ID 74):** Diese Seite ist im Hauptmenü (Hauptmenü) aktiv verlinkt, ihr Slug in der Datenbank lautet jedoch `__trashed` (obwohl sie veröffentlicht ist).
   * **Aktion:** Den Slug der Seite mit ID 74 im WordPress-Backend von `__trashed` wieder in `musik` ändern.
 
 ### 2. Doppelte und verwaiste Seiten konsolidieren (Dringend)
