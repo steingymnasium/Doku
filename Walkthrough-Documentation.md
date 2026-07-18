@@ -135,6 +135,51 @@ Folgende Seiten auf der neuen Website haben aktuell kein Beitragsbild. Sofern au
 * [ ] **Über die Schule** (ID 97) — [Edit-Link](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=97&action=edit) | [Vorschau](https://freiherr-vom-stein-gymnasium.de/ueber-die-schule/)
   * 🖼️ **Altes Bild vorhanden:** [Bild-Link (steingymnasium.de)](https://steingymnasium.de/wp-content/uploads/2020/12/aufkleber.png)
 
----
-> 💡 *Tipp:* Nutze WP-CLI zum schnellen Bearbeiten oder Sichten:
-> `wp @new post edit <ID>`
+### 6. Lesbarkeits-Analyse & Textoptimierung
+Die Lesbarkeit der Texte wurde automatisiert nach der deutschen Anpassung des **Flesch-Reading-Ease-Index (FRE)** bewertet. Ein niedriger Wert (< 50) oder eine durchschnittliche Satzlänge von über 20 Wörtern weist auf schwer verständliche, verschachtelte Sätze hin. Diese sollten für eine Schulwebsite vereinfacht werden.
+
+| Seite (ID) | Wörter | Sätze | Ø Satzlänge | FRE-Score | Status / Handlungsbedarf |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| **[Wir sind eine MINT Schule!](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=251&action=edit)** (ID 251) | 370 | 24 | 15.4 | **27.7** (Sehr schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 27.7 - Sehr schwer). |
+| **[Politik](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=157&action=edit)** (ID 157) | 73 | 1 | **73.0** | **27.7** (Sehr schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 27.7 - Sehr schwer). |
+| **[Schulprofil](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=235&action=edit)** (ID 235) | 547 | 26 | **21.0** | **29.6** (Sehr schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 29.6 - Sehr schwer). |
+| **[Schulinspektion](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=274&action=edit)** (ID 274) | 317 | 16 | 19.8 | **31.6** (Schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 31.6 - Schwer). |
+| **[Biologie](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=267&action=edit)** (ID 267) | 85 | 6 | 14.2 | **33.0** (Schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 33.0 - Schwer). |
+| **[Chemie](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=168&action=edit)** (ID 168) | 118 | 6 | 19.7 | **33.9** (Schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 33.9 - Schwer). |
+| **[Umweltschule](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=265&action=edit)** (ID 265) | 222 | 9 | **24.7** | **34.4** (Schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 34.4 - Schwer). |
+| **[Ethik](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=95&action=edit)** (ID 95) | 267 | 13 | **20.5** | **35.9** (Schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 35.9 - Schwer). |
+| **[Physik](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=165&action=edit)** (ID 165) | 103 | 6 | 17.2 | **37.3** (Schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 37.3 - Schwer). |
+| **[Geografie](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=489&action=edit)** (ID 489) | 218 | 9 | **24.2** | **37.4** (Schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 37.4 - Schwer). |
+| **[Deutsch](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=132&action=edit)** (ID 132) | 750 | 46 | 16.3 | **38.3** (Schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 38.3 - Schwer). |
+| **[Spanisch](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=150&action=edit)** (ID 150) | 181 | 10 | 18.1 | **39.1** (Schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 39.1 - Schwer). |
+| **[Besondere Stärken](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=256&action=edit)** (ID 256) | 1065 | 66 | 16.1 | **39.9** (Schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 39.9 - Schwer). |
+| **[Französisch](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=550&action=edit)** (ID 550) | 1394 | 97 | 14.4 | **42.4** (Schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 42.4 - Schwer). |
+| **[Sport](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=114&action=edit)** (ID 114) | 400 | 21 | 19.0 | **43.5** (Schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 43.5 - Schwer). |
+| **[Datenschutzerklärung](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=3&action=edit)** (ID 3) | 448 | 46 | 9.7 | **43.9** (Schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 43.9 - Schwer). |
+| **[Wirtschaft](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=163&action=edit)** (ID 163) | 148 | 10 | 14.8 | **43.9** (Schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 43.9 - Schwer). |
+| **[Kooperationen](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=269&action=edit)** (ID 269) | 98 | 13 | 7.5 | **45.9** (Schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 45.9 - Schwer). |
+| **[Gremien](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=140&action=edit)** (ID 140) | 236 | 13 | 18.2 | **46.6** (Schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 46.6 - Schwer). |
+| **[Bildende Kunst](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=96&action=edit)** (ID 96) | 197 | 11 | 17.9 | **47.8** (Schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 47.8 - Schwer). |
+| **[Diversity & Gender](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=149&action=edit)** (ID 149) | 149 | 6 | **24.8** | **48.0** (Schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 48.0 - Schwer). |
+| **[Schulsozialarbeit](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=275&action=edit)** (ID 275) | 398 | 24 | 16.6 | **48.3** (Schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 48.3 - Schwer). |
+| **[Mathematik](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=172&action=edit)** (ID 172) | 184 | 15 | 12.3 | **48.5** (Schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 48.5 - Schwer). |
+| **[Latein](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=138&action=edit)** (ID 138) | 220 | 13 | 16.9 | **49.3** (Schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 49.3 - Schwer). |
+| **[Hausordnung](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=147&action=edit)** (ID 147) | 51 | 3 | 17.0 | **49.4** (Schwer) | ⚠️ Geringer Lesbarkeitswert (Flesch: 49.4 - Schwer). |
+| **[FAQ‘s](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=670&action=edit)** (ID 670) | 2518 | 122 | **20.6** | 51.8 (Mittelschwer) | ⚠️ Sehr lange Sätze im Durchschnitt (20.6 Wörter pro Satz). |
+| **[Startseite](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=2&action=edit)** (ID 2) | 245 | 10 | **24.5** | 62.9 (Medium (Gut lesbar)) | ⚠️ Sehr lange Sätze im Durchschnitt (24.5 Wörter pro Satz). |
+| **[Musik](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=74&action=edit)** (ID 74) | 540 | 40 | 13.5 | 50.4 (Mittelschwer) | ✅ Gut lesbar |
+| **[Schulseelsorge](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=278&action=edit)** (ID 278) | 271 | 22 | 12.3 | 51.3 (Mittelschwer) | ✅ Gut lesbar |
+| **[Informatik](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=790&action=edit)** (ID 790) | 194 | 21 | 9.2 | 52.0 (Mittelschwer) | ✅ Gut lesbar |
+| **[Religion](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=604&action=edit)** (ID 604) | 303 | 23 | 13.2 | 55.6 (Mittelschwer) | ✅ Gut lesbar |
+| **[Darstellendes Spiel](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=825&action=edit)** (ID 825) | 137 | 9 | 15.2 | 58.0 (Mittelschwer) | ✅ Gut lesbar |
+| **[Englisch](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=136&action=edit)** (ID 136) | 258 | 25 | 10.3 | 59.0 (Mittelschwer) | ✅ Gut lesbar |
+| **[AGs & Projekte](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=153&action=edit)** (ID 153) | 322 | 52 | 6.2 | 62.8 (Medium (Gut lesbar)) | ✅ Gut lesbar |
+| **[7. Klasse](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=292&action=edit)** (ID 292) | 1236 | 65 | 19.0 | 63.3 (Medium (Gut lesbar)) | ✅ Gut lesbar |
+| **[5. Klasse](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=286&action=edit)** (ID 286) | 772 | 46 | 16.8 | 63.6 (Medium (Gut lesbar)) | ✅ Gut lesbar |
+| **[Philosophie](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=161&action=edit)** (ID 161) | 281 | 25 | 11.2 | 66.3 (Medium (Gut lesbar)) | ✅ Gut lesbar |
+| **[Impressum](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=1034&action=edit)** (ID 1034) | 149 | 30 | 5.0 | 69.0 (Medium (Gut lesbar)) | ✅ Gut lesbar |
+| **[Förderverein](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=514&action=edit)** (ID 514) | 442 | 24 | 18.4 | 69.3 (Medium (Gut lesbar)) | ✅ Gut lesbar |
+| **[Schulleitung](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=226&action=edit)** (ID 226) | 39 | 6 | 6.5 | 71.5 (Leicht) | ✅ Gut lesbar |
+| **[Unser Sekretariat](https://freiherr-vom-stein-spandau.de/wp-admin/post.php?post=314&action=edit)** (ID 314) | 64 | 8 | 8.0 | 94.3 (Sehr leicht) | ✅ Gut lesbar |
+
+*Insgesamt wurden 41 Seiten mit ausreichend Textinhalt analysiert. Bei 27 Seiten wird eine sprachliche Vereinfachung empfohlen.*
