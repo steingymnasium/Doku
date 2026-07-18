@@ -10,15 +10,15 @@ Diese Checkliste listet alle inhaltlichen und strukturellen Mängel auf, die **v
 
 ### 2. Doppelte und verwaiste Seiten konsolidieren (Dringend)
 Durch den Import existieren einige Seiten mehrfach. Oft zeigt das Menü auf eine leere Seite, während die Seite mit Inhalt nicht im Menü ist.
-* [ ] **Latein-Seiten (ID 138 & ID 933):**
+* [x] **Latein-Seiten (ID 138 & ID 933):**
   * Das Menü zeigt auf ID 138 (liegt unter Lehrkräfte/kollegium, hat **0 Zeichen Inhalt**).
   * Es existiert ID 933 (liegt im Root, hat **2457 Zeichen Inhalt**).
   * **Aktion:** Den Inhalt von ID 933 kopieren oder das Menü auf ID 933 umstellen. Die leere Seite ID 138 löschen.
-* [ ] **Spanisch-Seiten (ID 150, ID 962 & ID 976):**
+* [x] **Spanisch-Seiten (ID 150, ID 962 & ID 976):**
   * Das Menü zeigt auf ID 150 (liegt unter Lehrkräfte/kollegium, hat **0 Zeichen Inhalt**).
   * Es existieren ID 962 (**1985 Zeichen**) und ID 976 (**1942 Zeichen** mit Slug `spanisch-2`).
   * **Aktion:** Inhalte sichten, konsolidieren und das Menü auf die richtige Seite mit Inhalt umstellen. Verwaiste leere Seiten löschen.
-* [ ] **Ethik-Seiten (ID 95 & ID 928):**
+* [x] **Ethik-Seiten (ID 95 & ID 928):**
   * ID 95 (in Menü unter Lehrkräfte, **2304 Zeichen**).
   * ID 928 (nicht in Menü, **3931 Zeichen**).
   * **Aktion:** Inhalte vergleichen, den aktuelleren Inhalt (wahrscheinlich ID 928) auf die im Menü verlinkte Seite übertragen.
