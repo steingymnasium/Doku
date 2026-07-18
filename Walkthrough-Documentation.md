@@ -22,7 +22,7 @@ Durch den Import existieren einige Seiten mehrfach. Oft zeigt das Menü auf eine
   * ID 95 (in Menü unter Lehrkräfte, **2304 Zeichen**).
   * ID 928 (nicht in Menü, **3931 Zeichen**).
   * **Aktion:** Inhalte vergleichen, den aktuelleren Inhalt (wahrscheinlich ID 928) auf die im Menü verlinkte Seite übertragen.
-* [ ] **Hausordnung-Seiten (ID 147 & ID 919):**
+* [x] **Hausordnung-Seiten (ID 147 & ID 919):**
   * ID 147 (in Menü unter Über die Schule, **2192 Zeichen** - enthält Hausordnungs-PDF + Notfallordner).
   * ID 919 (nicht in Menü, enthält nur Hausordnungs-PDF).
   * **Aktion:** ID 919 löschen/weiterleiten, da ID 147 bereits die vollständigere Version ist.
