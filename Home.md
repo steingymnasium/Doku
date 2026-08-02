@@ -1,24 +1,24 @@
-# Willkommen im Schoolwebsite-Wiki!
+# Willkommen in der Schulwebsite-Dokumentation!
 
-Dieses Wiki enthält alle Dokumentationen, Anleitungen und To-Do-Listen für den Relaunch und Go-Live der neuen Schulwebsite des Freiherr-vom-Stein-Gymnasiums Spandau.
+Diese Dokumentation enthält alle Anleitungen, Berichte und To-Do-Listen für den Relaunch und Go-Live der neuen Schulwebsite des Freiherr-vom-Stein-Gymnasiums Spandau.
 
-## 📌 Inhalt des Wikis
+## 📌 Inhalt
 
 ### 🚀 Vorbereitung & Livegang
-* [[Go-Live Day To-Do-Liste|Go-Live-Day-Todo]] — Die Schritt-für-Schritt-Anleitung für den Tag des Livegangs.
-* [[Go-Live Walkthrough & Checkliste|Walkthrough-Documentation]] — Liste aller Aufgaben und inhaltlichen Korrekturen bis zum Livegang.
+* [Go-Live Day To-Do-Liste](./Go-Live-Day-Todo.md) — Die Schritt-für-Schritt-Anleitung für den Tag des Livegangs.
+* [Go-Live Walkthrough & Checkliste](./Walkthrough-Documentation.md) — Liste aller Aufgaben und inhaltlichen Korrekturen bis zum Livegang.
 
 ### 📚 Anleitungen & Handbücher
-* [[Handbuch für Fachbereiche & Editoren|Anleitungen-Fachbereiche]] — Anleitung zur Bearbeitung der Fachbereichsseiten und Nutzung des Wikis.
+* [Handbuch für Fachbereiche & Editoren](./Anleitungen-Fachbereiche.md) — Anleitung zur Bearbeitung der Fachbereichsseiten.
 
 ### 🔌 Custom WordPress Plugins
 Wir haben für das Stein-Gymnasium spezialisierte Plugins entwickelt bzw. angepasst. Hier findest du die Dokumentation zu jedem Plugin:
-1. [[M365 Single Sign-On (SSO)|Plugin-SSO]] — Login für Lehrer und Schüler über Entra ID und Synchronisierung.
-2. [[Event Manager|Plugin-Events]] — Ausflugs- und Veranstaltungsplanung mit Schüler- und Begleitungszuweisung.
-3. [[Elternschafts-Organisator|Plugin-Elternschaft]] — Klassenlisten, GEV-Einladungen, Mandate und digitale Wahlen.
-4. [[Frontend-Wiki|Plugin-Wiki]] — Integrierte Knowledgebase direkt auf der Website.
-5. [[Schoolfest-Organisator|Plugin-Schoolfest]] — Bedarfs- und Standbesetzungsplaner für Schulfeste.
-6. [[URL Changer|Plugin-UrlChanger]] — Sichere URL-Umschreibung für die Datenbank bei Domain-Umzügen.
+1. [M365 Single Sign-On (SSO)](./Plugin-SSO.md) — Login für Lehrer und Schüler über Entra ID und Synchronisierung.
+2. [Event Manager](./Plugin-Events.md) — Ausflugs- und Veranstaltungsplanung mit Schüler- und Begleitungszuweisung.
+3. [Elternschafts-Organisator](./Plugin-Elternschaft.md) — Klassenlisten, GEV-Einladungen, Mandate und digitale Wahlen.
+4. [Frontend-Wiki](./Plugin-Wiki.md) — Integrierte Knowledgebase direkt auf der Website.
+5. [Schoolfest-Organisator](./Plugin-Schoolfest.md) — Bedarfs- und Standbesetzungsplaner für Schulfeste.
+6. [URL Changer](./Plugin-UrlChanger.md) — Sichere URL-Umschreibung für die Datenbank bei Domain-Umzügen.
 
 ---
-> 💡 *Dieses Wiki wird automatisch gepflegt. Änderungen können über das Git-Repository vorgenommen werden.*
+> 💡 *Diese Dokumentation wird automatisch gepflegt. Änderungen können über das Git-Repository vorgenommen werden.*
